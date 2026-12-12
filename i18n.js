@@ -6,7 +6,7 @@
 window.GZ_I18N = {
 tr: {
   'meta.title': 'Gazobella Games',
-  'meta.desc': 'Gazobella Games: PC ve mobil için tuhaf fikirli oyunlar geliştiren bağımsız stüdyo. Painting Crew Simulator (PC, Steam Erken Erişim yakında) ve Clone Runner (Android).',
+  'meta.desc': 'Gazobella Games: PC ve mobil için tuhaf fikirli oyunlar geliştiren bağımsız stüdyo. House Painter Simulator (PC, Steam Erken Erişim yakında) ve Clone Runner (Android).',
   'boot': ['Çekirdek yükleniyor…', 'Masaüstü hazırlanıyor…', 'Rulolar boyaya batırılıyor…', 'Hazır.'],
   'theme.toDay': 'Gündüz temasına geç',
   'theme.toNight': 'Gece temasına geç',
@@ -35,7 +35,7 @@ tr: {
 },
 en: {
   'meta.title': 'Gazobella Games',
-  'meta.desc': 'Gazobella Games is an indie studio making games built on odd ideas, for PC and mobile. Painting Crew Simulator (PC, coming soon to Steam Early Access) and Clone Runner (Android).',
+  'meta.desc': 'Gazobella Games is an indie studio making games built on odd ideas, for PC and mobile. House Painter Simulator (PC, coming soon to Steam Early Access) and Clone Runner (Android).',
   'boot': ['Loading kernel…', 'Setting up the desktop…', 'Dipping the rollers in paint…', 'Ready.'],
   'boot.0': 'Loading kernel…',
   'boot.skip': 'Click to skip',
@@ -79,14 +79,15 @@ en: {
   'side.locked': 'Secret Project',
   'trash': 'Trash',
 
-  /* Painting Crew Simulator */
+  /* House Painter Simulator */
   'pcs.hero': 'A furnished living room freshly painted terracotta, with paint buckets and brushes on the floor',
-  'pcs.desc': 'You’re the boss of your own little painting and decorating shop. Grab a job off the notice board, get your supplies ready and do the apartment properly: cover everything in plastic, scrape, skim the plaster, sand it smooth, cut in the edges with brush and tape, then roll on two coats. Clean work, solid pay. The more you earn, the better your tools, the fancier your custom mixes at the tinting machine and the bigger the jobs.',
+  'pcs.desc': 'A calm, single-player painting sim set in a Turkish neighborhood. Start as Mahmut Usta’s apprentice: prep the room, scrape the peeling paint, fill, sand, prime and paint it clean, then get paid for how tidy the job is. In time, open your own paint shop: stock the shelves, mix colors at the tinting machine and ring customers up at the till.',
   'tag.sim': 'Simulation',
   'tag.fps': 'First-person',
   'tag.ea': 'Steam Early Access · coming soon',
-  'pcs.cta': 'Steam page coming soon',
-  'pcs.video': 'Painting Crew Simulator gameplay video',
+  'pcs.cta': 'Wishlist on Steam',
+  'pcs.press': 'Press kit',
+  'pcs.video': 'House Painter Simulator gameplay video',
   'pcs.s1': 'First-person view: roller in hand, a grey wall half painted terracotta, an armchair covered in plastic',
   'pcs.s2': 'A room prepared for painting: furniture pulled to the middle and covered with plastic sheets',
   'pcs.s3': 'Job handover: a slider comparing the room before and after',
@@ -108,10 +109,10 @@ en: {
   'cr.privacyHref': 'privacy-policy.html',
 
   /* devlog (dates shown as month + day; data-d stays DD.MM) */
-  'log.d7': 'Nov 20', 'log.7': 'Painting Crew Simulator: three shop sizes, an illustrated wholesaler and ready-mixed colors.',
-  'log.d6': 'Nov 19', 'log.6': 'Painting Crew Simulator: job handover with a before/after comparison and the customer’s reaction.',
-  'log.d1': 'Nov 14', 'log.1': 'Painting Crew Simulator: trailer edit is a wrap.',
-  'log.d2': 'Nov 8', 'log.2': 'Painting Crew Simulator: the master painter’s shop and the city map.',
+  'log.d7': 'Nov 20', 'log.7': 'House Painter Simulator: three shop sizes, an illustrated wholesaler and ready-mixed colors.',
+  'log.d6': 'Nov 19', 'log.6': 'House Painter Simulator: job handover with a before/after comparison and the customer’s reaction.',
+  'log.d1': 'Nov 14', 'log.1': 'House Painter Simulator: trailer edit is a wrap.',
+  'log.d2': 'Nov 8', 'log.2': 'House Painter Simulator: the master painter’s shop and the city map.',
   'log.d3': 'Oct 25', 'log.3': 'Clone Runner: Floor 2, forest levels and platforms.',
   'log.d4': 'Oct 23', 'log.4': 'Clone Runner: intro cinematic. The intern touched the red button.',
   'log.d5': 'Oct 22', 'log.5': 'Clone Runner: first playable prototype.',
@@ -128,12 +129,14 @@ en: {
 
   /* press kit */
   'press.task': 'press_kit.zip',
-  'press.contents': 'Contents:',
-  'press.shots': 'screenshots/ <small>for every game</small>',
-  'press.sheet': 'fact_sheet.pdf',
-  'press.trailers': 'trailers/',
-  'press.dl': 'Download (in the works)',
-  'press.note': 'For now, just email us with press requests.',
+  'press.contents': 'House Painter Simulator press kit:',
+  'press.shots': 'screenshots/ <small>English and Turkish UI</small>',
+  'press.gifs': 'gifs/',
+  'press.sheet': 'fact_sheet.txt',
+  'press.trailers': 'trailers/ <small>on the page</small>',
+  'press.dl': 'Open press kit',
+  'press.zip': 'Download ZIP (33 MB)',
+  'press.note': 'Keys and interviews:',
 
   /* about */
   'about.label': 'About us',
@@ -182,7 +185,7 @@ en: {
   'lb.next': 'Next image',
 
   /* search: windows (keys are matched accent-insensitively) */
-  'keys.w-paint': 'painting crew simulator paint painter decorating decorator renovation pc steam simulation sim game',
+  'keys.w-paint': 'house painter simulator painting crew simulator paint painter decorating decorator renovation pc steam simulation sim game',
   'keys.w-clone': 'clone runner clones android mobile phone time tower echo puzzle timing game',
   'keys.w-devlog': 'devlog dev log news updates notes changelog',
   'keys.w-games': 'games my games list pc mobile folder',
