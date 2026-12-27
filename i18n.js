@@ -135,7 +135,7 @@ en: {
   'press.sheet': 'fact_sheet.txt',
   'press.trailers': 'trailers/ <small>on the page</small>',
   'press.dl': 'Open press kit',
-  'press.zip': 'Download ZIP (33 MB)',
+  'press.zip': 'Download ZIP (37 MB)',
   'press.note': 'Keys and interviews:',
 
   /* about */
