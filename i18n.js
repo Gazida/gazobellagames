@@ -88,7 +88,7 @@ en: {
   'pcs.cta': 'Wishlist on Steam',
   'pcs.press': 'Press kit',
   'pcs.video': 'House Painter Simulator trailer',
-  'pcs.vsrc': 'presskit/video/trailer_jobs_en.mp4',
+  'pcs.vsrc': 'presskit/video/trailer_jobs_en.mp4?v=3',
   'pcs.vposter': 'presskit/video/trailer_jobs_en.jpg',
   'pcs.f1': 'img/pcs/shot1_en.jpg?v=6',
   'pcs.f3': 'img/pcs/shot3_en.jpg?v=6',
